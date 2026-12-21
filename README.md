@@ -41,6 +41,3 @@ resultado_example.com.txt
 * Socket
 * Colorama
 
-
-
-
